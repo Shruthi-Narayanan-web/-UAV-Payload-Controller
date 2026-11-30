@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "New_Library")(type "KiCad")(uri "C:/Users/Shruthi/Downloads/New_Library.kicad_sym")(options "")(descr ""))
+  (lib (name "uav_payload_library")(type "KiCad")(uri "${KIPRJMOD}/uav_payload_library.kicad_sym")(options "")(descr ""))
+)
