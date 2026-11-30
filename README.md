@@ -2,7 +2,7 @@
 
 An STM32F411CEU6-based payload controller for UAV applications. It integrates GPS, IMU, LoRa telemetry, a load-cell weight sensor, a flow sensor, microSD logging, USB, and PWM pump control on a single 4-layer PCB designed in KiCad.
 
-![Board Render](docs/images/board_render.png)
+![Board Render](docs/images/UAV_payload_3D_view.png)
 
 ---
 
