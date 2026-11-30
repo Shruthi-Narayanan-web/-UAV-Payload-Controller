@@ -1,0 +1,32 @@
+# KiCad backup, autosave, and cache files
+*.bak
+*-backup*
+*-bak
+*.kicad_pcb-bak
+*.sch-bak
+*-cache.lib
+fp-info-cache
+_autosave-*
+
+# KiCad local user state (window layout, preferences)
+*.kicad_prl
+
+# KiCad temporary files
+*.kicad_sch.lock
+*.lck
+~*.kicad*
+
+# STM32CubeIDE build output
+Debug/
+Release/
+*.elf
+*.map
+*.list
+*.hex
+*.bin
+
+# OS and editor files
+Thumbs.db
+.DS_Store
+desktop.ini
+*.swp
