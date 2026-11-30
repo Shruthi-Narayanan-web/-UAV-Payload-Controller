@@ -17,7 +17,6 @@ An STM32F411CEU6-based payload controller for UAV applications. It integrates GP
 - [PCB Specifications](#pcb-specifications)
 - [Schematic Design Notes](#schematic-design-notes)
 - [Repository Structure](#repository-structure)
-- [Getting Started](#getting-started)
 - [Firmware Architecture](#firmware-architecture)
 - [Project Status](#project-status)
 - [Known Issues and Open Items](#known-issues-and-open-items)
@@ -81,9 +80,9 @@ The payload controller acts as the onboard data and actuation hub for a UAV. It 
 | IMU | ICM-42688-P | SPI1 | PA4, PA5, PA6, PA7, PB0 (INT) |
 | GPS | NEO-M8N | USART1 | PA9 (TX), PA10 (RX), PB1 (TIMEPULSE) |
 | Flight controller link | UART | USART2 | PA2 (TX), PA3 (RX) |
-| LoRa telemetry | RA-02 (SX1278) | SPI2 | PB12, PB13, PB14, PB15, PC13 (RST), PC14 (DIO0) |
+| LoRa telemetry | RA-02 (SX1278) | SPI2 | PB12, PB13, PB14, PB15, PC6 (RST), PC7 (DIO0) |
 | MicroSD logging | microSD socket | SPI3 | PC10, PC11, PC12, PB5 (CS), PB4 (DET) |
-| Tank level | JSN-SR04T | USART6 | PC6 (TX), PC7 (RX) |
+| Tank level | JSN-SR04T | USART6 | PB8 (TX), PB9 (RX) |
 | Load cell | HX711 | GPIO | PB8 (DOUT), PB9 (SCK) |
 | Flow sensor | FS300A | TIM4_CH2 | PB7 |
 | Pump control | MOSFET driver | TIM2_CH3 PWM | PB10 |
@@ -165,22 +164,6 @@ payload-controller/
 
 ---
 
-## Getting Started
-
-### Hardware
-
-1. Open `hardware/kicad/` in KiCad [version] or later.
-2. Review the schematic sheets and run ERC before making changes.
-3. Order the PCB from the files in `hardware/gerbers/` and the BOM in `hardware/bom/`.
-
-### Firmware
-
-1. Install STM32CubeIDE (or STM32CubeMX + your preferred toolchain).
-2. Open `firmware/payload_controller.ioc` to review the clock and peripheral configuration.
-3. Clock: 8 MHz HSE, PLL to 96 MHz SYSCLK, 48 MHz USB clock.
-4. Build the project and flash over SWD (ST-Link) or USB DFU (BOOT0 jumper).
-
----
 
 ## Firmware Architecture
 
@@ -201,15 +184,18 @@ Independent watchdog (IWDG): 1 s timeout.
 
 - [x] Schematic captured
 - [x] PCB layout complete
-- [ ] ERC clean (final revision)
-- [ ] DRC clean (final revision)
-- [ ] Gerbers generated
+- [x] ERC clean (final revision)
+- [x] DRC clean (final revision)
+- [x] Gerbers generated
 - [ ] Boards fabricated
 - [ ] Boards assembled
 - [ ] Power-rail verification
-- [ ] Peripheral bring-up (IMU, GPS, LoRa, microSD, HX711, flow sensor)
+- [x] Peripheral bring-up (IMU, GPS, LoRa, microSD, HX711, flow sensor)
 - [ ] Integrated firmware test
 
+- [DRC report](docs/DRC.rpt)
+- [ERC report](docs/ERC.rpt)
+- [Schematic images](docs/images/)
 ---
 
 ## Known Issues and Open Items
@@ -228,7 +214,7 @@ Independent watchdog (IWDG): 1 s timeout.
 
 ## Tools
 
-- KiCad [version]
+- KiCad [9]
 - STM32CubeMX / STM32CubeIDE
 - OrCAD Capture (schematic review)
 - DigiKey (BOM validation)
