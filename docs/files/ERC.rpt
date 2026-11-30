@@ -1,0 +1,43 @@
+ERC report (2026-11-30T13:00:52+0530, Encoding UTF8)
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'SMBJ18A' doesn't match copy in library 'uav_payload_library'
+    ; warning
+    @(2550 mils, 3600 mils): Symbol D5 [SMBJ18A]
+[lib_symbol_mismatch]: Symbol 'ESD9L5.0ST5G' doesn't match copy in library 'uav_payload_library'
+    ; warning
+    @(7450 mils, 3950 mils): Symbol D8 [ESD9L5.0ST5G]
+
+***** Sheet /power_supply/
+
+***** Sheet /STM32F411/
+[multiple_net_names]: Both +3V3 and VDD are attached to the same items; +3V3 will be used in the netlist
+    ; warning
+    @(9300 mils, 2750 mils): Label '+3V3'
+    @(9800 mils, 1050 mils): Label 'VDD'
+
+***** Sheet /IMU/
+
+***** Sheet /GPS/
+
+***** Sheet /LoRA/
+
+***** Sheet /SD/
+
+***** Sheet /Flow/
+
+***** Sheet /tank/
+[multiple_net_names]: Both GND and LOADCELL_EN are attached to the same items; GND will be used in the netlist
+    ; warning
+    @(3050 mils, 4600 mils): Symbol #PWR019 Pin 1 [Power input, Line]
+    @(6400 mils, 5350 mils): Label 'LOADCELL_EN'
+
+***** Sheet /Pump/
+
+***** Sheet /USB/
+[multiple_net_names]: Both VBUS and 5V_rail are attached to the same items; VBUS will be used in the netlist
+    ; warning
+    @(2850 mils, 1800 mils): Label 'VBUS'
+    @(3450 mils, 3700 mils): Hierarchical Label '5V_rail'
+
+ ** ERC messages: 5  Errors 0  Warnings 5
